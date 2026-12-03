@@ -72,12 +72,14 @@ Analyzing survey feedback and extracting meaningful insights.
   ![Profile Views](https://komarev.com/ghpvc/?username=AjmalAsharaf-7&color=blueviolet&style=for-the-badge)
 
 ---
-## 🏆 GitHub Trophies
+## 🏆 GitHub Achievements
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=AjmalAsharaf-7&theme=tokyonight&no-frame=true&row=1&column=6" width="100%" />
-</p>
+- 🚀 Building Data Analytics Projects
+- 💻 Practicing Python and SQL
+- 📊 Learning Power BI and Data Visualization
+- 🌱 Continuously Improving My Skills
 
+  
 ## 🤝 Connect With Me
 
 - 🐙 [GitHub](https://github.com/AjmalAsharaf-7)
