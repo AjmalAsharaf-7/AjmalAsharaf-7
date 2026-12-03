@@ -113,12 +113,20 @@ Interactive dashboard for analyzing sales performance and business insights.
 - 🌱 Continuously Improving My Skills
 
   
-## 🤝 Connect With Me
+<h2 align="center">🤝 Connect With Me</h2>
 
-- 🐙 [GitHub](https://github.com/AjmalAsharaf-7)
-- 📧 Email: ajmalajuameen777@gmail.com
-- 💼 LinkedIn: www.linkedin.com/in/ajmalasharaf777
+<p align="center">
+  <a href="https://github.com/AjmalAsharaf-7">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
 
----
+  <a href="https://www.linkedin.com/in/ajmalasharaf777/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+
+  <a href="mailto:ajmalajuameen777@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
 
 ⭐ Thanks for visiting my profile!
