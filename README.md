@@ -71,8 +71,8 @@ Analyzing survey feedback and extracting meaningful insights.
 ## 🤝 Connect With Me
 
 - 🐙 [GitHub](https://github.com/AjmalAsharaf-7)
-- 📧 Email: Add your email address here
-- 💼 LinkedIn: Add your LinkedIn profile here
+- 📧 Email: ajmalajuameen777@gmail.com
+- 💼 LinkedIn: www.linkedin.com/in/ajmalasharaf777
 
 ---
 
