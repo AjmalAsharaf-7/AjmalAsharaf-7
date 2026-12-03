@@ -70,7 +70,6 @@ Analyzing survey feedback and extracting meaningful insights.
 
 <p align="center">
   ![Profile Views](https://komarev.com/ghpvc/?username=AjmalAsharaf-7&color=blueviolet&style=for-the-badge)
-</p>
 
 ---
 ## 🏆 GitHub Trophies
