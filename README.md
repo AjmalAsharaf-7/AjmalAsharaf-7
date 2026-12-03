@@ -64,11 +64,22 @@ Analyzing survey feedback and extracting meaningful insights.
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AjmalAsharaf-7&show_icons=true&theme=tokyonight)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=AjmalAsharaf-7&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AjmalAsharaf-7&theme=tokyonight&hide_border=true" width="48%" />
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AjmalAsharaf-7&layout=compact&theme=tokyonight)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AjmalAsharaf-7&layout=compact&theme=tokyonight&hide_border=true" width="50%" />
+</p>
 
 ---
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=AjmalAsharaf-7&theme=tokyonight&no-frame=true&row=1&column=6" width="100%" />
+</p>
 
 ## 🤝 Connect With Me
 
