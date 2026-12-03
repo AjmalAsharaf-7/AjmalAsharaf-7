@@ -81,7 +81,7 @@ Netflix content analysis and interactive data visualization.
 
 **Technologies:** Power BI | Data Visualization
 
-[📂 View Project](YOUR_NETFLIX_REPOSITORY_LINK)
+[📂 View Project](https://github.com/AjmalAsharaf-7/Mini-Project)
 
 ---
 
