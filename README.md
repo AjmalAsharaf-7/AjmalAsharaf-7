@@ -43,22 +43,55 @@ Turning raw data into meaningful insights through data analysis, visualization, 
 
 ---
 
-## 📂 My Projects
+## 🚀 My Featured Projects
 
-### 1. EV Battery Health Analysis
+### 🔋 1. EV Battery Health Analysis
+
 Exploratory Data Analysis of Electric Vehicle Battery Health using Python.
 
-### 2. Social Media Engagement Analytics
-Analyzing social media engagement using Python, Pandas, and visualization techniques.
+**Technologies:** Python | Pandas | NumPy | Matplotlib
 
-### 3. Netflix Data Analysis
-Analyzing Netflix content and creating interactive visualizations.
+[📂 View Project](https://github.com/AjmalAsharaf-7/EV-Battery-Health-Analysis)
 
-### 4. Sales Analytics Dashboard
-Sales performance analysis using Power BI.
+---
 
-### 5. Survey Feedback Analyzer
+### 📱 2. Social Media Engagement Analytics
+
+Analyzing social media engagement metrics to discover meaningful insights using Python.
+
+**Technologies:** Python | Pandas | NumPy | Data Visualization
+
+[📂 View Project](https://github.com/AjmalAsharaf-7/Social-Media-Engagement-Analytics-Using-Python)
+
+---
+
+### 📝 3. Survey Feedback Analyzer
+
 Analyzing survey feedback and extracting meaningful insights.
+
+**Technologies:** Python | Data Analysis
+
+[📂 View Project](https://github.com/AjmalAsharaf-7/Survey-Feedback-Analyzer)
+
+---
+
+### 🎬 4. Netflix Mini Project
+
+Netflix content analysis and interactive data visualization.
+
+**Technologies:** Power BI | Data Visualization
+
+[📂 View Project](YOUR_NETFLIX_REPOSITORY_LINK)
+
+---
+
+### 📊 5. Sales Analytics Dashboard
+
+Interactive dashboard for analyzing sales performance and business insights.
+
+**Technologies:** Power BI | Data Visualization
+
+[📂 View Project](YOUR_SALES_REPOSITORY_LINK)
 
 ---
 
