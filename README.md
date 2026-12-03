@@ -129,4 +129,17 @@ Interactive dashboard for analyzing sales performance and business insights.
   </a>
 </p>
 
+---
+
+## 📈 My Contribution Graph
+
+[![Ajmal's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=AjmalAsharaf-7&theme=tokyo-night)](https://github.com/AjmalAsharaf-7)
+
+---
+
+## 👀 Profile Visitors
+
+![Visitors](https://komarev.com/ghpvc/?username=AjmalAsharaf-7&color=blue&style=for-the-badge)
+
+
 ⭐ Thanks for visiting my profile!
