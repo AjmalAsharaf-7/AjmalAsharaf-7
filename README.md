@@ -1,26 +1,19 @@
-\<h1 align="center">Hi 👋, I'm Ajmal Asharaf\</h1>
+# 👋 Hi, I'm Ajmal Asharaf
 
-\<h3 align="center">Aspiring Data Analyst | Data Analytics Enthusiast\</h3>
+### Aspiring Data Analyst | Data Analytics Enthusiast
 
-\<p align="center">
 Turning raw data into meaningful insights through data analysis, visualization, and problem-solving.
-\</p>
-
-\<p align="center">
-\<a href="[https://github.com/AjmalAsharaf-7](https://github.com/AjmalAsharaf-7)">GitHub\</a> •
-\<a href="[https://www.linkedin.com/in/ajmalasharaf777/](https://www.linkedin.com/in/ajmalasharaf777/)">LinkedIn\</a>
-\</p>
 
 ---
 
 ## 👨‍💻 About Me
 
 - 🎓 B.Com Graduate.
-- 📊 Passionate about Data Analytics and Business Intelligence.
+- 📊 Interested in Data Analytics and Business Intelligence.
 - 💻 Learning Python, SQL, Excel, and Power BI.
-- 📈 Interested in Data Cleaning, Exploratory Data Analysis, and Data Visualization.
+- 📈 Interested in Data Cleaning, EDA, and Data Visualization.
 - 🚀 Building real-world Data Analytics projects.
-- 🎯 Aspiring to start my career as a Data Analyst.
+- 🎯 Aspiring Data Analyst.
 
 ---
 
@@ -28,71 +21,59 @@ Turning raw data into meaningful insights through data analysis, visualization, 
 
 ### Data Analytics & Visualization
 
-\<p> \<img src="[https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoft-excel\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)"/> \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)"/> \</p>
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![Power BI](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 ### Python Libraries
 
-\<p>
-\<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)"/>
-\</p>
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
 ### Tools
 
 - Jupyter Notebook
 - MySQL
-- GitHub
 - Microsoft Excel
 - Power BI Desktop
+- GitHub
 
 ---
 
 ## 📂 My Projects
 
 ### 1. EV Battery Health Analysis
-
 Exploratory Data Analysis of Electric Vehicle Battery Health using Python.
 
-### 2. Netflix Data Analysis
+### 2. Social Media Engagement Analytics
+Analyzing social media engagement using Python, Pandas, and visualization techniques.
 
-Netflix content analysis and interactive dashboard using Power BI.
+### 3. Netflix Data Analysis
+Analyzing Netflix content and creating interactive visualizations.
 
-### 3. Sales Analytics Dashboard
+### 4. Sales Analytics Dashboard
+Sales performance analysis using Power BI.
 
-Sales performance analysis with interactive Power BI visualizations.
-
-### 4. Social Media Engagement Analysis
-
-Analyzing social media engagement metrics using Python and data visualization.
-
-### 5. MySQL Database Assignments
-
-Practicing SQL queries, database creation, constraints, and data manipulation.
+### 5. Survey Feedback Analyzer
+Analyzing survey feedback and extracting meaningful insights.
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-\<img src="[https://github-readme-stats.vercel.app/api?username=AjmalAsharaf-7&show_icons=true&theme=tokyonight](https://github-readme-stats.vercel.app/api?username=AjmalAsharaf-7\&show_icons=true\&theme=tokyonight)"/>
-\</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AjmalAsharaf-7&show_icons=true&theme=tokyonight)
 
-\<p align="center">
-\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=AjmalAsharaf-7&layout=compact&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=AjmalAsharaf-7\&layout=compact\&theme=tokyonight)"/>
-\</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AjmalAsharaf-7&layout=compact&theme=tokyonight)
 
 ---
 
 ## 🤝 Connect With Me
 
-\<p> \<a href="[https://github.com/AjmalAsharaf-7](https://github.com/AjmalAsharaf-7)">GitHub\</a> | \<a href="[https://www.linkedin.com/in/ajmalasharaf777/](https://www.linkedin.com/in/ajmalasharaf777/)">LinkedIn\</a> \</p>
+- 🐙 [GitHub](https://github.com/AjmalAsharaf-7)
+- 📧 Email: Add your email address here
+- 💼 LinkedIn: Add your LinkedIn profile here
 
 ---
 
-\<p align="center">
-⭐ Thanks for visiting my GitHub profile!
-\</p>
-
-
-
+⭐ Thanks for visiting my profile!
