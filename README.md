@@ -65,16 +65,14 @@ Analyzing survey feedback and extracting meaningful insights.
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AjmalAsharaf-7&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AjmalAsharaf-7&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="https://streak-stats.demolab.com/?user=AjmalAsharaf-7&theme=tokyonight&hide_border=true" width="60%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AjmalAsharaf-7&layout=compact&theme=tokyonight&hide_border=true" width="50%" />
+  ![Profile Views](https://komarev.com/ghpvc/?username=AjmalAsharaf-7&color=blueviolet&style=for-the-badge)
 </p>
 
 ---
-
 ## 🏆 GitHub Trophies
 
 <p align="center">
